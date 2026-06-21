@@ -10,7 +10,7 @@ Visit the web app at:
 **[InventoryPro](https://inventory-pro.onrender.com/)**
 Just open the link in any browser, no download required.
 
-Inventory-Pro works on any device — computer, tablet, or phone. No installation required.
+Inventory-Pro works on any device computer, tablet, or phone. No installation required.
 
 # What Is Inventory-Pro?
 
@@ -34,7 +34,7 @@ If you want a simple tool that keeps your inventory accurate without spreadsheet
 # Key Features
 
 * **Product Management**
-Add items with details like name, category, quantity, and description — all in seconds.
+Add items with details like name, category, quantity, and description all in seconds.
 
 * **Real-Time Inventory Tracking**
 Always know what’s in stock, what’s running low, and what needs restocking.
